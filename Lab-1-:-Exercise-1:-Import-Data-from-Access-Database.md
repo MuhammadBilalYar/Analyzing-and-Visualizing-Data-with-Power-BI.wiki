@@ -11,13 +11,13 @@ VanArsdel's US office stores the sales data on an Access database. You will need
 1. Connect to the Access database by using **Get Data** and select the Access database file.
 1. Select the following tables to be imported: **bi_date, bi_geo, bi_manufacturer, bi_product,** and **bi_salesFact**.
 1. Edit the query before loading to the data model.
-1. Filter the rows on the **bi_salesFact **query to include dates from January 1st, 2000. (Hint: Apply a **Date filter** in the **Date **column to import dates after December 31st, 1999. Before you can apply a date filter, you need to change the **Date **column's **Data Type** to **Date**).
-1. Filter the rows on the **bi_date **query to include dates from January 1st, 2000. (Hint: Apply a **Date filter** in the **Date **column to import dates after December 31st, 1999. Before you can apply a date filter, you need to change the **Date **column's **Data Type** to **Date**).
+1. Filter the rows on the **bi_salesFact** query to include dates from January 1st, 2000. (Hint: Apply a **Date filter** in the **Date** column to import dates after December 31st, 1999. Before you can apply a date filter, you need to change the **Date** column's **Data Type** to **Date** ).
+1. Filter the rows on the **bi_date** query to include dates from January 1st, 2000. (Hint: Apply a **Date filter** in the **Date** column to import dates after December 31st, 1999. Before you can apply a date filter, you need to change the **Date** column's **Data Type** to **Date** ).
 1. Rename the queries as follows:
-1.  * bi_date: **Date**
-1.  * bi_geo: **Locations**
-1.  * bi_manufacturer: **Manufacturers**
-1.  * bi_product: **Products**
-1.  * bi_salesFact: **Sales**
-1. Load the data into Power BI Desktop. This might take a few minutes.
-1. Explore the imported data in the **Data **View. 
+  * bi_date: **Date**
+  * bi_geo: **Locations**
+  * bi_manufacturer: **Manufacturers**
+  * bi_product: **Products**
+  * bi_salesFact: **Sales**
+10. Load the data into Power BI Desktop. This might take a few minutes.
+11. Explore the imported data in the **Data** View. 
