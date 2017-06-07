@@ -1,4 +1,4 @@
-#Exercise 2: Import Data from a Folder Containing CSV Files
+# Exercise 2: Import Data from a Folder Containing CSV Files
 Continue with your Power BI file from the previous exercise. You want to create a Query for the International sales and append the Query to the Query from US Sales.
 
 1. Download the **[Zip File](https://github.com/MicrosoftLearning/Analyzing-Visualizing-Data-PowerBI/raw/master/Lab1/InternationalSales.zip)** containing VanArsdel's international sales data. Extract the file to "C:\DAT207x". You can use other folders, but if you are going to use the starter file provided at each lab instead of your own file, then it is recommended to use the absolute path given above in order to successfully perform the schedule refresh in Lab 4. You should see 4 CSV files in the "C:\DAT207x\International" folder.
