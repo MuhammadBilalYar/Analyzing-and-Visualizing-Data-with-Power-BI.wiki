@@ -1,4 +1,3 @@
-# Lab Overview
 ## SOURCES FILES:
 NOTE: You can Download All Above mentioned source files From This [GitHub Repository](https://github.com/MicrosoftLearning/Analyzing-Visualizing-Data-PowerBI)
 ### SCENARIO
